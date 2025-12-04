@@ -16,7 +16,11 @@ The project includes:
 
 > Replace the image below with a real screenshot of your app.
 
-![Dashboard Screenshot](images/dashboard.png)
+## 📸 Dashboard Preview
+
+<p align="center">
+  <img src="dashboard.png" width="900">
+</p>
 
 ---
 
